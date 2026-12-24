@@ -1,0 +1,11 @@
+{
+  "name": "oyen-homes",
+  "version": "1.1.0",
+  "description": "List homes for sale or rent on Oyen Homes and answer buyer enquiries from your assistant.",
+  "mcpServers": {
+    "oyen-homes": {
+      "httpUrl": "https://mcp.oyenhomes.com/mcp"
+    }
+  },
+  "contextFileName": "oyen-homes/skills/list-property/SKILL.md"
+}

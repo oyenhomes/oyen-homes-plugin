@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "oyen-homes": {
+      "type": "streamable-http",
+      "url": "https://mcp.oyenhomes.com/mcp",
+      "description": "Property listing and enquiry tools for sellers, by Oyen Homes",
+      "timeout": 30000
+    }
+  }
+}

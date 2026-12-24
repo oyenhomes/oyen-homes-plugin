@@ -1,0 +1,16 @@
+{
+  "name": "oyen-homes-marketplace",
+  "metadata": {
+    "description": "Property listing and enquiry tools from Oyen Homes."
+  },
+  "owner": {
+    "name": "Oyen Homes"
+  },
+  "plugins": [
+    {
+      "name": "oyen-homes",
+      "source": "./oyen-homes",
+      "description": "List homes for sale or rent on Oyen Homes and answer buyer enquiries from your assistant."
+    }
+  ]
+}

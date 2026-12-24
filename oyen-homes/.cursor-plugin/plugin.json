@@ -1,0 +1,19 @@
+{
+  "name": "oyen-homes",
+  "displayName": "Oyen Homes",
+  "version": "1.1.0",
+  "description": "List homes for sale or rent on Oyen Homes and answer buyer enquiries from your assistant.",
+  "author": {
+    "name": "Oyen Homes"
+  },
+  "homepage": "https://oyenhomes.com/assistants",
+  "repository": "https://github.com/oyenhomes/oyen-homes-plugin",
+  "keywords": [
+    "real-estate",
+    "property",
+    "rentals"
+  ],
+  "logo": "https://oyenhomes.com/icons/512",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

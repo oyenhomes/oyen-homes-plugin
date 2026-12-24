@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oyen-homes": {
+      "type": "http",
+      "url": "https://mcp.oyenhomes.com/mcp"
+    }
+  }
+}
