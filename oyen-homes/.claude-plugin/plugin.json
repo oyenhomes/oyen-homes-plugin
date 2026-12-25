@@ -15,5 +15,7 @@
     "property-listing",
     "rentals",
     "real-estate-agent"
-  ]
+  ],
+  "supportUrl": "https://oyenhomes.com/contact",
+  "documentationUrl": "https://oyenhomes.com/assistants"
 }
