@@ -8,18 +8,7 @@ An Oyen Homes seller account with a verified email. You can create one free whil
 
 ## Connect
 
-In Claude Code, install the plugin:
-
-```text
-/plugin marketplace add oyenhomes/oyen-homes-plugin
-/plugin install oyen-homes@oyen-homes-marketplace
-```
-
-Then type `/mcp`, choose `oyen-homes` and sign in on the Oyen Homes page. To connect without the plugin:
-
-```text
-claude mcp add --transport http oyen-homes https://mcp.oyenhomes.com/mcp
-```
+Add Oyen Homes from the Claude directory. The first time you use it, Claude asks you to sign in on the Oyen Homes page.
 
 ## Try it
 
