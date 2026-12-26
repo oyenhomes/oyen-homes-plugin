@@ -17,15 +17,19 @@ Add Oyen Homes from the Claude directory. The first time you use it, Claude asks
 - "Change the price of my Example Street home to USD 415,000."
 - "Any new enquiries on Oyen Homes? Summarize them and draft a reply to each."
 
-## What it can do
+## What it can do in your name
 
 | | |
 | --- | --- |
-| Listings | Read your listings and how many people saved or asked about them; create, change, submit and delete drafts; find an address on the map; add photos from links or your phone |
-| Published homes | Change the price; mark a home sold or rented |
-| Enquiries | Read enquiries, reply to the person who wrote, set a status |
+| Read | Your listings and drafts, how many people saved or asked about a home, and your buyer enquiries, including the name, email address, phone number and messages of the people who wrote |
+| Create and change | Private listing drafts, with photos from web links you give. It can also make a link for adding photos from your phone. Anyone who has that link can add photos to that draft and see its title, for up to 24 hours |
+| Publish | Submit a draft as a listing. A complete listing can go live on the public website at once |
+| Change a published listing | Change the asking price, which shows to the public at once. Mark a home sold or rented, which removes it from the public website at once and cannot be undone here |
+| Send | Email your reply to the person who made an enquiry. It is sent at once and cannot be recalled |
+| Delete | Permanently delete a draft. It cannot delete a published listing |
+| Organize | Mark enquiries as read and set their status |
 
-Submitting a draft can publish it at once. A new price, and a home marked sold or rented, show at once. Replies are emailed at once. Your assistant should ask you before each of these.
+Your assistant should show you the details and ask you before it publishes, sends, deletes or changes something public.
 
 It cannot see your password, make payments, buy ads, change your account, or edit the text, photos or place of a published listing.
 
