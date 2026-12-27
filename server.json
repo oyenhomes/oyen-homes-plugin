@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.oyenhomes/oyen-homes",
   "title": "Oyen Homes",
-  "description": "List homes for sale or rent on Oyen Homes and answer buyer enquiries from your assistant.",
-  "version": "1.1.0",
+  "description": "List homes and answer buyers, or search homes, set alerts and contact sellers, on Oyen Homes.",
+  "version": "1.2.0",
   "repository": {
     "url": "https://github.com/oyenhomes/oyen-homes-plugin",
     "source": "github"

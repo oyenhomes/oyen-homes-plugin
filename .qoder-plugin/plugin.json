@@ -1,12 +1,13 @@
 {
   "name": "oyen-homes",
-  "version": "1.1.0",
-  "description": "List homes for sale or rent on Oyen Homes and answer buyer enquiries from your assistant.",
+  "version": "1.2.0",
+  "description": "List homes and answer buyers, or search homes, set alerts and contact sellers, on Oyen Homes.",
   "author": {
     "name": "Oyen Homes"
   },
   "skills": [
-    "oyen-homes/skills/list-property",
-    "oyen-homes/skills/answer-enquiries"
+    "./oyen-homes/skills/list-property",
+    "./oyen-homes/skills/answer-enquiries",
+    "./oyen-homes/skills/find-home"
   ]
 }

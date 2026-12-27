@@ -1,7 +1,7 @@
 {
   "name": "oyen-homes",
-  "version": "1.1.0",
-  "description": "List homes for sale or rent on Oyen Homes and answer buyer enquiries from your assistant.",
+  "version": "1.2.0",
+  "description": "List homes and answer buyers, or search homes, set alerts and contact sellers, on Oyen Homes.",
   "author": {
     "name": "Oyen Homes",
     "url": "https://oyenhomes.com"
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Oyen Homes",
     "shortDescription": "List homes, answer buyers",
-    "longDescription": "Turn notes, spreadsheets or pages from your own website into property listings on Oyen Homes. Your assistant prepares private drafts, finds the address on a map for you to confirm, tells you what is missing, and submits only when you say so. You can add photos from your phone with a private link, change a price, or mark a home sold or rented. It can also show new buyer enquiries, summarize them, and send the replies you approve.\n\nYou sign in to your own Oyen Homes seller account and choose what the assistant may do. It cannot see your password, make payments, buy ads, change your account, or edit the text, photos or place of a published listing. Disconnect at any time on oyenhomes.com.",
+    "longDescription": "Turn notes, spreadsheets or pages from your own website into property listings on Oyen Homes. Your assistant prepares private drafts, finds the address on a map for you to confirm, tells you what is missing, and submits only when you say so. You can add photos from your phone with a private link, edit or reprice a listed home, or mark it sold or rented. It can also show new buyer enquiries, summarize them, and send the replies you approve.\n\nLooking for a home? It can search, compare and save homes, email you when a matching one is listed, and send the seller a question or viewing request you approve. Oyen Homes is new, so many places have no homes yet.\n\nYou sign in to your own Oyen Homes account and choose what the assistant may do. It cannot see your password, make payments, buy ads or change your account. Disconnect at any time on oyenhomes.com.",
     "developerName": "Oyen Homes",
     "category": "Productivity",
     "websiteURL": "https://oyenhomes.com/assistants",
