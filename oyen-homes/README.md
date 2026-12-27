@@ -1,5 +1,7 @@
 # Oyen Homes
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-oyenhomes-oyen-homes-plugin-d65aa75e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-oyenhomes-oyen-homes-plugin-d65aa75e)
+
 List homes for sale or rent on [Oyen Homes](https://oyenhomes.com) and answer buyers from Claude and other AI assistants. Or look for a home: search, compare, save, set an alert, and contact the seller.
 
 ## What you need
