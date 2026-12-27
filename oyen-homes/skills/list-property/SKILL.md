@@ -22,8 +22,8 @@ description: Create, check and submit property listings on Oyen Homes. Use when 
 - `take_listing_down` is for a home that was not sold or rented. Same care: it cannot be brought back here.
 - `get_listing_activity` shows saves and enquiries. Page views are not available; never estimate them.
 
-Homes with a paid promotion are edited on oyenhomes.com.
+Homes with a paid promotion are edited on the Oyen Homes website.
 
 ## Plans
 
-When the user asks about plans, limits or ads, use `get_plans` and give the facts and the link. The user pays on oyenhomes.com. Do not suggest an upgrade the user did not ask about.
+When the user asks about plans, limits or ads, use `get_plans` and give the facts and the link. The user pays on the Oyen Homes website. Do not suggest an upgrade the user did not ask about.

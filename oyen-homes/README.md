@@ -1,6 +1,6 @@
 # Oyen Homes
 
-List homes for sale or rent on [Oyen Homes](https://oyenhomes.com) and answer buyers from Claude and other AI assistants. Or look for a home: search, compare, save, set an alert, and contact the seller.
+List homes for sale or rent on Oyen Homes and answer buyers from Claude and other AI assistants. Or look for a home: search, compare, save, set an alert, and contact the seller.
 
 ## What you need
 
@@ -34,12 +34,12 @@ Add Oyen Homes from the Claude directory. The first time you use it, Claude asks
 
 Your assistant should show you the details and ask you before it publishes, sends, deletes or changes something public.
 
-It cannot see your password, make payments, buy ads or change your account. It can show what each plan costs; anything paid is confirmed by you on oyenhomes.com.
+It cannot see your password, make payments, buy ads or change your account. It can show what each plan costs; anything paid is confirmed by you on the Oyen Homes website.
 
 ## Privacy and control
 
-You choose the permissions when you connect. What your assistant reads is handled under its own privacy policy. Disconnect at any time at [oyenhomes.com/assistants](https://oyenhomes.com/assistants). See the [privacy policy](https://oyenhomes.com/legal/privacy) and [terms](https://oyenhomes.com/legal/terms).
+You choose the permissions when you connect. What your assistant reads is handled under its own privacy policy. Disconnect at any time on the assistants page of the Oyen Homes website. See the privacy policy and terms on the Oyen Homes website.
 
 Oyen Homes is a newer marketplace, free to list on in any country, and many places have no homes yet. It is not an MLS, so keep your other listings running too.
 
-Help: [oyenhomes.com/assistants](https://oyenhomes.com/assistants)
+Help: see the assistants page of the Oyen Homes website.
